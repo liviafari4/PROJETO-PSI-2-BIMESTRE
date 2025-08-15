@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}Erro interno{% endblock %}
+
+{% block pagina %}Erro 500{% endblock %}
+
+{% block conteudo %}
+<h2>Ocorreu um erro interno</h2>
+<a href="{{ url_for('index') }}">Voltar para home</a>
+{% endblock %}

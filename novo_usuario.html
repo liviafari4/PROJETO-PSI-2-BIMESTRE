@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Novo Usuário{% endblock %}
+
+{% block pagina %}Cadastrar Usuário{% endblock %}
+
+{% block conteudo %}
+<form action="{{ url_for('novo_usuario') }}" method="POST">
+    <input type="text" name="nome" placeholder="Nome do usuário">
+    <input type="password" name="senha" placeholder="Senha">
+    <button>Cadastrar</button>
+</form>
+{% endblock %}

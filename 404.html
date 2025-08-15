@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}Página não encontrada{% endblock %}
+
+{% block pagina %}Erro 404{% endblock %}
+
+{% block conteudo %}
+<h2>Página não encontrada</h2>
+<a href="{{ url_for('index') }}">Voltar para home</a>
+{% endblock %}
